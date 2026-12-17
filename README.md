@@ -73,7 +73,7 @@ const b6mv = {
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,cs,html,css,postgres&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,cs,html,css,lua,java,c++postgres&theme=dark" alt="Languages" />
 
 **Frameworks & tools**
 
