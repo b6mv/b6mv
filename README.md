@@ -77,7 +77,7 @@ const b6mv = {
 
 **Frameworks & tools**
 
-<img src="https://skillicons.dev/icons?i=react,electron,nodejs,vite,dotnet,supabase&theme=dark" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,electron,nodejs,vite,supabase&theme=dark" alt="Frameworks" />
 
 **Workflow**
 
